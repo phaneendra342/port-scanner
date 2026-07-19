@@ -1,0 +1,3 @@
+# This project uses native Python standard libraries only.
+# No external dependencies (like modules pip install requirements) are required.
+# Built and tested purely using Python 3 native modules: socket, time, datetime, sys, os.

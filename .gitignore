@@ -1,0 +1,13 @@
+# Python bytecode caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local user configuration/environments
+.venv/
+venv/
+ENV/
+.vscode/
+
+# Project Generated Scan outputs
+scan_report_*.txt
